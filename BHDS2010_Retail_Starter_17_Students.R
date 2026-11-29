@@ -14,7 +14,8 @@
 library(ggplot2)
 
 # Student 02: Load dplyr
-
+#install.packages("dplyr") ##Uncomment if package has not been previously downloaded
+library(dplyr)
 
 # Student 03: Import the full retail CSV as sales
 # Hint: sales <- readr::read_csv("BHDS2010_Retail_Transactions_1200000.csv", show_col_types = FALSE)

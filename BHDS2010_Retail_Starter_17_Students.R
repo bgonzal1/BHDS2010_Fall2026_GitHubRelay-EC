@@ -19,8 +19,9 @@ library(dplyr)
 
 # Student 03: Import the full retail CSV as sales
 # Hint: sales <- readr::read_csv("BHDS2010_Retail_Transactions_1200000.csv", show_col_types = FALSE)
-
-
+#after running the install for dplyr and using setwd() in console, the following data should now be loaded to sales
+sales<- readr::read_csv("BHDS2010_Retail_Transactions_1200000.csv", show_col_types = FALSE)
+   
 # Student 04: Display the first six rows
 
 

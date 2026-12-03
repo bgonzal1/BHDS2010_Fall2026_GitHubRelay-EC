@@ -62,7 +62,11 @@ sales %>%
   #na.rm=TRUE so that R ignores missing values
 
 # Student 13: Create a Sales histogram
-
+library(scales) # needed for the y axis scaling
+ggplot(sales, aes(x = Sales)) +                                                                                                                                                                                                                                                                                               
+  geom_histogram(fill="lightpink", color = "white") + # using default number of bins
+  scale_y_continuous(labels = comma) + # to remove the scientific notation and use a more readable count notation 
+  labs(title = "Distribution of Sales", x = "Sales", y = "Count/Frequency")                                                                                                                                                                                                                                                
 
 # Student 14: Create a boxplot of Sales by Category
 

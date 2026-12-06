@@ -23,7 +23,10 @@ library(dplyr)
 sales<- readr::read_csv("BHDS2010_Retail_Transactions_1200000.csv", show_col_types = FALSE)
    
 # Student 04: Display the first six rows
+#Using the head() function to display the first six rows of the sales dataset.
+#This function allows us to preview the data
 
+head(sales, 6)
 
 # Student 05: Display dataset dimensions
 

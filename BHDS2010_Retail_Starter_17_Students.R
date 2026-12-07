@@ -31,6 +31,9 @@ head(sales, 6)
 # Student 05: Display dataset dimensions
 
 
+dim(sales)
+
+
 # Student 06: Display column names
 
 

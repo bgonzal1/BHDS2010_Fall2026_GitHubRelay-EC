@@ -35,7 +35,8 @@ dim(sales)
 
 
 # Student 06: Display column names
-
+#Display all column names in the sales dataset
+names(sales)
 
 # Student 07: Calculate total Sales
 

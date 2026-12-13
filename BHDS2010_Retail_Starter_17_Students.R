@@ -39,6 +39,7 @@ dim(sales)
 names(sales)
 
 # Student 07: Calculate total Sales
+sum(sales$Sales, na.rm = TRUE)
 
 
 # Student 08: Calculate average Sales

@@ -43,6 +43,7 @@ sum(sales$Sales, na.rm = TRUE)
 
 
 # Student 08: Calculate average Sales
+mean(sales$Sales, na.rm = TRUE)
 
 
 # Student 09: Calculate maximum Sales

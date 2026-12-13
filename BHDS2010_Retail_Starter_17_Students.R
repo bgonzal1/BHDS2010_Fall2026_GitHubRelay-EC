@@ -47,7 +47,7 @@ mean(sales$Sales, na.rm = TRUE)
 
 
 # Student 09: Calculate maximum Sales
-
+max(sales$Sales, na.rm = TRUE)
 
 # Student 10: Calculate minimum Sales
 

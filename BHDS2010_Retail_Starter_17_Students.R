@@ -50,7 +50,7 @@ mean(sales$Sales, na.rm = TRUE)
 max(sales$Sales, na.rm = TRUE)
 
 # Student 10: Calculate minimum Sales
-
+min(sales$Sales, na.rm = TRUE)
 
 # Student 11: Count transactions by Category
 

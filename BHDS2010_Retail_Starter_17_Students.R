@@ -53,7 +53,7 @@ max(sales$Sales, na.rm = TRUE)
 min(sales$Sales, na.rm = TRUE)
 
 # Student 11: Count transactions by Category
-
+sales %>% count(Category, name = "n_transactions")
 
 # Student 12: Calculate total Sales by Category
 

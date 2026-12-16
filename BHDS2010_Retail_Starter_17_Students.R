@@ -56,7 +56,10 @@ min(sales$Sales, na.rm = TRUE)
 sales %>% count(Category, name = "n_transactions")
 
 # Student 12: Calculate total Sales by Category
-
+sales %>% 
+  group_by(Category) %>%
+  summarise(total_sales = sum(Sales, na.rm=TRUE))
+  #na.rm=TRUE so that R ignores missing values
 
 # Student 13: Create a Sales histogram
 

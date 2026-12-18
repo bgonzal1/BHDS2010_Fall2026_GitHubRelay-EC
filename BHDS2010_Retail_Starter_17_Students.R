@@ -86,7 +86,11 @@ ggplot(sales, aes(x = Category, y = Sales, fill = Category)) +
   theme(legend.position = "none")
 
 # Student 15: Create a bar chart of total Sales by Category
-
+sales %>% 
+  group_by(Category) %>%
+  summarise(total_sales = sum(Sales, na.rm=TRUE)) %>%
+ggplot(aes(x = Category, y= total_sales)) + geom_col(fill ="red") +
+  scale_y_continuous(labels = comma)
 
 # Student 16: Create a scatterplot of Quantity vs Sales (sample rows)
 # Hint: use set.seed(2026) and sample_n() to plot a manageable subset

@@ -69,7 +69,21 @@ ggplot(sales, aes(x = Sales)) +
   labs(title = "Distribution of Sales", x = "Sales", y = "Count/Frequency")                                                                                                                                                                                                                                                
 
 # Student 14: Create a boxplot of Sales by Category
-
+ggplot(sales, aes(x = Category, y = Sales, fill = Category)) +
+  #To help with visibility for the outliers
+  geom_boxplot(
+    outlier.size = 0.7,
+    outlier.alpha = 0.6,
+    outlier.shape = 20,
+    outlier.color = "blue"
+  ) +
+  labs(
+    title = "Distribution of Sales by Category",
+    x = "Product Category",
+    y = "Sales"
+  ) + 
+  theme_minimal() +
+  theme(legend.position = "none")
 
 # Student 15: Create a bar chart of total Sales by Category
 

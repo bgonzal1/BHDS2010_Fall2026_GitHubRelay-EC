@@ -95,6 +95,24 @@ ggplot(aes(x = Category, y= total_sales)) + geom_col(fill ="red") +
 # Student 16: Create a scatterplot of Quantity vs Sales (sample rows)
 # Hint: use set.seed(2026) and sample_n() to plot a manageable subset
 
+set.seed(2026) #the random sample will be the same every time script is run
+
+sales_sample <- sales %>% 
+  sample_n(5000) #plotting all rows (1.2 million) would be slow and crowded
+
+ggplot(sales_sample, aes(x = Quantity, y = Sales)) +
+  geom_point(color = "darkgreen", alpha = 0.3, size = 1) + 
+  scale_y_continuous(breaks = seq(0, 1500, by = 250)) + 
+  scale_x_continuous(breaks = seq(0, 8, by = 1)) +
+  labs(
+    title = "Quantity vs Sales",
+    subtitle = "(Random Sample of 5,000 Transactions)",
+    x = "Quantity",
+    y = "Sales"
+  ) +
+  theme_bw() +
+  theme(plot.title = element_text(hjust = 0.5), #center the title
+        plot.subtitle = element_text(hjust = 0.5)) #center the subtitle
 
 # Student 17: Add chart labels, write business insights, and run the entire script
 # Add labels to an existing plot, then write 2-3 business insights as comments.
